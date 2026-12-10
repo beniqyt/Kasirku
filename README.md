@@ -123,7 +123,7 @@ Berikut akun pengguna yang tersedia untuk pengujian aplikasi:
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@kasirku.test | Belum ditentukan |
+| Admin | admin@kasirku.test | AdminKasir123! |
 | Kasir | kasir@kasirku.test | KasirKu123! |
 
 **Keterangan hak akses:**
